@@ -72,33 +72,9 @@
 
 ## 架构
 
-```mermaid
-flowchart TB
-    U[人：定义问题 / 审假设 / 解释结果] --> O[Orchestrator<br/>状态机 + 门禁]
-    O --> S1[1 赛题分析]
-    S1 --> G1{人工确认}
-    G1 -->|approve| S2[2 建模推导]
-    G1 -->|revise| S1
-    S2 --> G2{人工确认}
-    G2 -->|approve| S3[3 编程求解]
-    G2 -->|revise| S2
-    S3 --> G3{人工确认}
-    G3 -->|approve| S4[4 图表生成]
-    G3 -->|revise| S3
-    S4 --> G4{人工确认}
-    G4 -->|approve| S5[5 论文撰写]
-    G4 -->|revise| S4
-    S5 --> G5{人工确认}
-    G5 -->|approve| S6[6 海报输出]
-    G5 -->|revise| S5
-    S6 --> G6{人工确认}
-    G6 -->|approve| D[交付：PDF + 海报 + 报告]
-
-    K[(skills/<br/>7 个 SKILL.md)] -.按阶段加载.-> O
-    O --> T[工具层<br/>read/write/run_python/compile_latex]
-    T --> A[(项目产物<br/>analysis/ modeling/ code/<br/>results/ figures/ paper/ poster/)]
-    O --> ST[(.mathmodel<br/>state / events / transcripts)]
-```
+<p align="center">
+  <img src="docs/assets/architecture.svg" alt="MathModel Copilot 架构：三行 S 型流水线" width="100%">
+</p>
 
 **分层职责**
 
@@ -367,7 +343,7 @@ math-model-agent/
 ├── docs/
 │   ├── ARCHITECTURE.md   # 架构与状态机
 │   ├── STAGE_CONTRACTS.md# 契约细则
-│   └── assets/           # Banner 与海报预览
+│   └── assets/           # Banner、S 型架构图与海报预览
 ├── tests/                # 26 个测试
 ├── release/              # 课程作业海报 PDF（Release 同款）
 ├── pyproject.toml
