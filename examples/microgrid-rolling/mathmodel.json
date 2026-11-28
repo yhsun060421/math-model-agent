@@ -1,0 +1,21 @@
+{
+  "name": "波动电价下的微网源荷储滚动调度",
+  "competition": "custom",
+  "language": "zh",
+  "problem_file": "problem.md",
+  "team": [
+    { "name": "孙毅恒", "student_id": "10241510445", "role": "问题定义 / 建模 / 论文" },
+    { "name": "高海航", "student_id": "10241510482", "role": "数据 / 编程 / 图表" },
+    { "name": "王璇羿", "student_id": "10241510495", "role": "文献 / 校验 / 海报" }
+  ],
+  "advisor": "",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "max_tokens": 32000,
+  "max_iterations": 40,
+  "skill_char_budget": 120000,
+  "python_executable": "python",
+  "latex_engine": "xelatex",
+  "command_timeout_sec": 900,
+  "min_data_figures": 3
+}

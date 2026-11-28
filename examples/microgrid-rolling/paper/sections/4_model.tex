@@ -1,0 +1,78 @@
+\section{模型建立}
+
+\subsection{问题 1：特征统计模型}
+
+平均负荷、峰值负荷、光伏电量与渗透率分别为
+
+\begin{equation}
+\bar L=\frac{1}{T}\sum_{t=1}^{T}L(t),\qquad
+L_{\max}=\max_{1\le t\le T}L(t),
+\end{equation}
+
+\begin{equation}
+E_{PV}=\sum_{t=1}^{T}PV(t),\qquad
+\eta=\frac{E_{PV}}{\sum_{t=1}^{T}L(t)}.
+\end{equation}
+
+峰谷时段按小时聚合后取均值最大与最小的连续 3 小时。
+
+\subsection{问题 2：日前固定购电模型}
+
+日前合同按预测净负荷签订：
+
+\begin{equation}
+q_{da}(t)=\max\left(0,\ \hat L(t)-\widehat{PV}(t)\right).
+\end{equation}
+
+逐时成本由合同成本、缺口应急成本与余量售电收益组成：
+
+\begin{equation}
+C_{fix}=\sum_{t=1}^{T}\left[
+p_{da}(t)q_{da}(t)
++p_{em}\left(N(t)-q_{da}(t)\right)^{+}
+-\alpha p_{da}(t)\left(q_{da}(t)-N(t)\right)^{+}
+\right],
+\label{eq:fixed}
+\end{equation}
+
+其中 $(x)^{+}=\max(x,0)$。式 \eqref{eq:fixed} 的三项分别对应“按合同买电”“不够就应急买”
+“多了就低价卖”。由于合同在日前锁定，$q_{da}$ 不随日内信息变化。
+
+\subsection{问题 3：日内滚动调整模型}
+
+每 12 小时用更新预报修正未执行时段，并对调整幅度做硬约束：
+
+\begin{equation}
+\begin{aligned}
+q_{roll}(t)=\operatorname{clip}\big(&\max\left(0,\tilde L(t)-\widetilde{PV}(t)\right),\\
+&0.75q_{da}(t),\ 1.25q_{da}(t)\big).
+\end{aligned}
+\label{eq:roll}
+\end{equation}
+
+成本为
+
+\begin{equation}
+\begin{aligned}
+C_{roll}=\sum_{t=1}^{T}\Big[&
+p_{da}(t)q_{da}(t)
++p_{rt}(t)\left(q_{roll}(t)-q_{da}(t)\right)\\
+&+p_{em}\left(N(t)-q_{roll}(t)\right)^{+}
+-\alpha p_{rt}(t)\left(q_{roll}(t)-N(t)\right)^{+}
+\Big].
+\end{aligned}
+\label{eq:rollcost}
+\end{equation}
+
+式 \eqref{eq:rollcost} 与式 \eqref{eq:fixed} 的差别只有两项：调整增量按实时价结算，
+以及偏差以 $q_{roll}$ 而非 $q_{da}$ 为基准。节省率定义为
+
+\begin{equation}
+s=\frac{C_{fix}-C_{roll}}{C_{fix}}\times 100\%.
+\end{equation}
+
+\subsection{问题 4：敏感性模型}
+
+令更新预报误差取 $e\in\{0,0.167,0.333,0.5,0.667,1\}$，分别重算 $C_{roll}(e)$ 与
+$s(e)$。预期 $s(e)$ 随 $e$ 单调不增；当 $e=1$ 时更新预报与日前预报同误差，
+滚动策略退化为固定策略，$s(1)\approx 0$。该退化检查同时验证了实验隔离是否成立。

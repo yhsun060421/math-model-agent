@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# 运行产物（示例的 .mathmodel 状态是有意保留的，不在此忽略）
+.mathmodel/transcripts/
+.mathmodel/briefs/
+**/.mathmodel/transcripts/
+**/.mathmodel/briefs/
+
+# LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.spl
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bcf
+*.run.xml
+
+# 编辑器/系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 临时
+*.tmp
+*.bak
+~$*

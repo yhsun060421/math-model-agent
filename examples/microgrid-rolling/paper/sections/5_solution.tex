@@ -1,0 +1,81 @@
+\section{求解结果}
+
+\subsection{问题 1 的结果}
+
+由表 \ref{tab:stat}，一周平均负荷 999.89 kW，峰值 1474.62 kW，光伏电量 29908.28 kWh，
+渗透率 17.80\%。负荷晚峰出现在 18--21 时，而光伏在 18 时后迅速退出，形成“晚峰缺电”。
+这一时序错配意味着：合同若只按日均净负荷签订，晚峰会系统性缺电，凌晨则系统性余电。
+
+\subsection{问题 2 的结果}
+
+按式 \eqref{eq:fixed} 逐时结算，固定策略的一周总成本为 5182.46 万元，应急购电
+7537.7 kWh，余量售电 3304.46 kWh，平均购电价 375.34 元/MWh。应急购电集中在晚峰与
+预测偏低的小时，其单价 1100 元/MWh 显著高于日前价，是成本抬升的主要来源。
+
+\subsection{问题 3 的结果}
+
+按式 \eqref{eq:roll} 与式 \eqref{eq:rollcost} 结算，滚动策略总成本为 4716.88 万元，
+应急购电 2638.2 kWh，调整电量 7047.41 kWh，平均购电价 341.62 元/MWh。两种策略的
+对比如表 \ref{tab:compare} 与图 \ref{fig:cost} 所示。
+
+\begin{table}[htbp]
+  \centering
+  \caption{两种购电策略对比}
+  \label{tab:compare}
+  \begin{tabular}{lccc}
+    \toprule
+    指标 & 日前固定 & 日内滚动 & 变化 \\
+    \midrule
+    总成本（万元） & 5182.46 & 4716.88 & $-465.59$ \\
+    应急购电（kWh） & 7537.7 & 2638.2 & $-65.0\%$ \\
+    余量售电（kWh） & 3304.46 & --- & --- \\
+    调整电量（kWh） & --- & 7047.41 & --- \\
+    平均购电价（元/MWh） & 375.34 & 341.62 & $-33.72$ \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.72\textwidth]{../figures/fig_strategy_cost.pdf}
+  \caption{两种策略的总成本。滚动策略节省 465.59 万元，降幅 8.98\%。}
+  \label{fig:cost}
+\end{figure}
+
+节省额为 465.59 万元，降幅 8.98\%。差异来源可以分解为两条：其一，日内更新预报更准，
+合同更贴近实际净负荷，减少了高价应急购电；其二，调整增量按实时价结算，而实时价在
+多数时段低于应急价，因而把“事后应急”换成了“事前修正”。应急购电量下降 65.0\%
+直接印证了第一条。
+
+\subsection{问题 4 的结果}
+
+对更新预报误差 $e$ 做扫描，结果见表 \ref{tab:sens} 与图 \ref{fig:sens}。
+
+\begin{table}[htbp]
+  \centering
+  \caption{更新预报误差对滚动策略的影响}
+  \label{tab:sens}
+  \begin{tabular}{cccc}
+    \toprule
+    误差水平 & 滚动成本（万元） & 节省率 & 应急购电（kWh） \\
+    \midrule
+    0\%  & 4473.33 & 13.68\% & 49.87 \\
+    5\%  & 4587.09 & 11.49\% & 1256.28 \\
+    10\% & 4705.08 & 9.21\%  & 2512.57 \\
+    15\% & 4823.07 & 6.94\%  & 3768.85 \\
+    20\% & 4941.06 & 4.66\%  & 5025.14 \\
+    30\% & 5177.04 & 0.11\%  & 7537.70 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.72\textwidth]{../figures/fig_sensitivity.pdf}
+  \caption{节省率随更新预报误差单调下降；误差达到日前水平时收益趋近于零。}
+  \label{fig:sens}
+\end{figure}
+
+节省率由 13.68\% 单调降至 0.11\%，应急购电量由 49.87 kWh 升至 7537.7 kWh。当误差
+达到 30\%（与日前预报同水平）时，滚动策略几乎退化为固定策略，节省率趋近于零。
+这说明收益的主要来源是“预报更新带来的信息增量”，而不是滚动这一形式本身。

@@ -1,0 +1,48 @@
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+
+\usepackage{geometry}
+\geometry{left=2.5cm,right=2.5cm,top=2.6cm,bottom=2.6cm}
+\usepackage{amsmath,amssymb,bm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black}
+\usepackage{listings}
+\lstset{basicstyle=\ttfamily\small,breaklines=true,frame=single}
+
+\title{\textbf{波动电价下的微网源荷储滚动调度}}
+\author{孙毅恒\quad 10241510445 \and 高海航\quad 10241510482 \and 王璇羿\quad 10241510495}
+\date{}
+
+\begin{document}
+
+\maketitle
+
+\input{sections/0_abstract}
+
+\tableofcontents
+\newpage
+
+\input{sections/1_intro}
+\input{sections/2_analysis}
+\input{sections/3_assumptions}
+\input{sections/4_model}
+\input{sections/5_solution}
+\input{sections/6_validation}
+\input{sections/7_evaluation}
+
+\bibliographystyle{plain}
+\begin{thebibliography}{9}
+\bibitem{wang2014} 王成山, 武震, 李鹏. 微电网关键技术研究[J]. 电工技术学报, 2014, 29(2): 1--12.
+\bibitem{parisio2014} Parisio A, Rikos E, Glielmo L. A model predictive control approach to microgrid operation optimization[J]. IEEE Transactions on Control Systems Technology, 2014, 22(5): 1813--1827.
+\bibitem{birge2011} Birge J R, Louveaux F. Introduction to Stochastic Programming[M]. 2nd ed. New York: Springer, 2011.
+\bibitem{lu2020} 刘一欣, 郭力, 王成山. 微电网两阶段鲁棒优化经济调度方法[J]. 中国电机工程学报, 2018, 38(14): 4013--4022.
+\end{thebibliography}
+
+\end{document}

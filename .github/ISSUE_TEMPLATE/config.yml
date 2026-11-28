@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 使用问题
+    url: https://github.com/yhsun060421/math-model-agent/discussions
+    about: 先在这里提问，而不是直接开 Issue

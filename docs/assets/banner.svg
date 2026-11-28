@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="380" viewBox="0 0 1280 380" role="img" aria-label="MathModel Copilot">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="55%" stop-color="#12233b"/>
+      <stop offset="100%" stop-color="#1b3a4b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5eead4"/>
+      <stop offset="100%" stop-color="#f0a35e"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#ffffff" opacity="0.08"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="380" fill="url(#bg)"/>
+  <rect width="1280" height="380" fill="url(#dots)"/>
+  <circle cx="1130" cy="60" r="180" fill="#5eead4" opacity="0.06"/>
+  <circle cx="90" cy="340" r="150" fill="#f0a35e" opacity="0.07"/>
+
+  <g font-family="'Segoe UI','Microsoft YaHei','Noto Sans SC',sans-serif">
+    <text x="64" y="86" fill="#8fb3c9" font-size="16" letter-spacing="4">HUMAN-IN-THE-LOOP · MATH MODELING AGENT</text>
+    <text x="62" y="152" fill="#f4f8fb" font-size="54" font-weight="700">MathModel Copilot</text>
+    <text x="64" y="196" fill="#b8cfe0" font-size="22">把数学建模 Skill 变成有状态、有工具、有契约、有人工门禁的 Agent</text>
+    <rect x="64" y="220" width="88" height="4" rx="2" fill="url(#accent)"/>
+
+    <g transform="translate(64,262)">
+      <g>
+        <rect x="0" y="0" width="150" height="58" rx="10" fill="#ffffff" opacity="0.07" stroke="#ffffff" stroke-opacity="0.16"/>
+        <text x="16" y="24" fill="#5eead4" font-size="12" font-weight="700">01</text>
+        <text x="16" y="45" fill="#e6f2f8" font-size="15">赛题分析</text>
+      </g>
+      <g transform="translate(168,0)">
+        <rect x="0" y="0" width="150" height="58" rx="10" fill="#ffffff" opacity="0.07" stroke="#ffffff" stroke-opacity="0.16"/>
+        <text x="16" y="24" fill="#5eead4" font-size="12" font-weight="700">02</text>
+        <text x="16" y="45" fill="#e6f2f8" font-size="15">建模推导</text>
+      </g>
+      <g transform="translate(336,0)">
+        <rect x="0" y="0" width="150" height="58" rx="10" fill="#ffffff" opacity="0.07" stroke="#ffffff" stroke-opacity="0.16"/>
+        <text x="16" y="24" fill="#5eead4" font-size="12" font-weight="700">03</text>
+        <text x="16" y="45" fill="#e6f2f8" font-size="15">编程求解</text>
+      </g>
+      <g transform="translate(504,0)">
+        <rect x="0" y="0" width="150" height="58" rx="10" fill="#ffffff" opacity="0.07" stroke="#ffffff" stroke-opacity="0.16"/>
+        <text x="16" y="24" fill="#f0a35e" font-size="12" font-weight="700">04</text>
+        <text x="16" y="45" fill="#e6f2f8" font-size="15">图表生成</text>
+      </g>
+      <g transform="translate(672,0)">
+        <rect x="0" y="0" width="150" height="58" rx="10" fill="#ffffff" opacity="0.07" stroke="#ffffff" stroke-opacity="0.16"/>
+        <text x="16" y="24" fill="#f0a35e" font-size="12" font-weight="700">05</text>
+        <text x="16" y="45" fill="#e6f2f8" font-size="15">论文撰写</text>
+      </g>
+      <g transform="translate(840,0)">
+        <rect x="0" y="0" width="150" height="58" rx="10" fill="#ffffff" opacity="0.07" stroke="#ffffff" stroke-opacity="0.16"/>
+        <text x="16" y="24" fill="#f0a35e" font-size="12" font-weight="700">06</text>
+        <text x="16" y="45" fill="#e6f2f8" font-size="15">海报输出</text>
+      </g>
+    </g>
+
+    <g transform="translate(1046,96)">
+      <rect x="0" y="0" width="170" height="86" rx="12" fill="#0b1220" opacity="0.55" stroke="#5eead4" stroke-opacity="0.35"/>
+      <text x="18" y="30" fill="#5eead4" font-size="13" font-weight="700">7 / 89</text>
+      <text x="18" y="52" fill="#dbe9f2" font-size="13">实际使用的 Skill</text>
+      <text x="18" y="72" fill="#8fb3c9" font-size="12">其余 82 个未进入本 Agent</text>
+    </g>
+  </g>
+</svg>

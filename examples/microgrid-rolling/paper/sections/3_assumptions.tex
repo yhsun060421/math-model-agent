@@ -1,0 +1,34 @@
+\section{模型假设与符号说明}
+
+\subsection{模型假设}
+
+\begin{enumerate}[label=H\arabic*.,leftmargin=3em]
+  \item 小时内的功率与价格恒定，成本按小时累加，忽略爬坡与启停。
+  \item 日前预测误差由确定性正弦项刻画；日内更新预报的误差按比例 $e\in[0,1]$ 缩小。
+  \item 合同调整无交易费用；调整增量为正时按实时价购电，为负时按实时价的 30\% 售电。
+  \item 实际净负荷高于合同的部分必须按应急价补购，不存在切负荷。
+  \item 不考虑储能、网络潮流、线路容量与辅助服务；这些在模型评价中讨论。
+  \item 价格单位为元/MWh，功率为 kW，1 小时间隔下乘积为元。
+\end{enumerate}
+
+\subsection{符号说明}
+
+\begin{table}[htbp]
+  \centering
+  \caption{主要符号}
+  \label{tab:symbol}
+  \begin{tabular}{clcl}
+    \toprule
+    符号 & 含义 & 符号 & 含义 \\
+    \midrule
+    $L(t)$ & 实际负荷 & $PV(t)$ & 实际光伏 \\
+    $\hat L(t)$ & 日前预测负荷 & $\widehat{PV}(t)$ & 日前预测光伏 \\
+    $\tilde L(t)$ & 更新预测负荷 & $\widetilde{PV}(t)$ & 更新预测光伏 \\
+    $N(t)$ & 实际净负荷 & $q_{da}(t)$ & 日前合同电量 \\
+    $q_{roll}(t)$ & 滚动合同电量 & $p_{da}(t)$ & 日前价 \\
+    $p_{rt}(t)$ & 实时价 & $p_{em}$ & 应急价 \\
+    $\alpha$ & 售电折价 & $\kappa$ & 调整上限 \\
+    $e$ & 更新预报相对误差 & $s$ & 节省率 \\
+    \bottomrule
+  \end{tabular}
+\end{table}

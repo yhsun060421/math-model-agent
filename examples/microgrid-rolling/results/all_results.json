@@ -1,0 +1,70 @@
+{
+  "Q1_load_profile": {
+    "hours": 168,
+    "avg_load_kw": 999.89,
+    "peak_load_kw": 1474.62,
+    "pv_energy_kwh": 29908.28,
+    "pv_penetration_pct": 17.8
+  },
+  "Q2_strategy_cost": {
+    "fixed": {
+      "total_cost": 51824631.67,
+      "emergency_kwh": 7537.7,
+      "sold_kwh": 3304.46,
+      "avg_price": 375.34
+    },
+    "rolling": {
+      "total_cost": 47168764.25,
+      "emergency_kwh": 2638.2,
+      "adjusted_kwh": 7047.41,
+      "avg_price": 341.62
+    },
+    "saving_yuan": 4655867.42,
+    "saving_pct": 8.984,
+    "emergency_reduction_pct": 65.0
+  },
+  "Q3_sensitivity": [
+    {
+      "forecast_error_pct": 0,
+      "rolling_cost": 44733303.07,
+      "saving_pct": 13.683,
+      "emergency_kwh": 49.87
+    },
+    {
+      "forecast_error_pct": 5,
+      "rolling_cost": 45870859.74,
+      "saving_pct": 11.488,
+      "emergency_kwh": 1256.28
+    },
+    {
+      "forecast_error_pct": 10,
+      "rolling_cost": 47050772.93,
+      "saving_pct": 9.212,
+      "emergency_kwh": 2512.57
+    },
+    {
+      "forecast_error_pct": 15,
+      "rolling_cost": 48230686.11,
+      "saving_pct": 6.935,
+      "emergency_kwh": 3768.85
+    },
+    {
+      "forecast_error_pct": 20,
+      "rolling_cost": 49410599.3,
+      "saving_pct": 4.658,
+      "emergency_kwh": 5025.14
+    },
+    {
+      "forecast_error_pct": 30,
+      "rolling_cost": 51770425.67,
+      "saving_pct": 0.105,
+      "emergency_kwh": 7537.7
+    }
+  ],
+  "Q4_conclusion": {
+    "headline": "预测更新与合同调整带来可核验的成本下降",
+    "saving_pct": 8.984,
+    "emergency_reduction_pct": 65.0,
+    "caveat": "示例为确定性简化模型，数字用于演示流程，不代表原论文实验结论。"
+  }
+}

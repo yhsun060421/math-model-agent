@@ -1,0 +1,401 @@
+{
+  "schema": 1,
+  "project": "波动电价下的微网源荷储滚动调度",
+  "created_at": "2026-11-28T10:12:55+08:00",
+  "updated_at": "2026-11-28T10:12:56+08:00",
+  "current_stage": "poster",
+  "status": "completed",
+  "last_error": null,
+  "stages": {
+    "analyze": {
+      "status": "approved",
+      "attempts": 1,
+      "started_at": "2026-11-28T10:12:55+08:00",
+      "finished_at": "2026-11-28T10:12:55+08:00",
+      "summary": "示例产物已通过契约检查",
+      "gate": {
+        "decision": "approve",
+        "note": "示例演示：人工确认通过",
+        "at": "2026-11-28T10:12:55+08:00"
+      },
+      "validation": {
+        "stage": "analyze",
+        "ok": true,
+        "checks": [
+          {
+            "name": "赛题分析报告存在",
+            "ok": true,
+            "detail": "analysis\\PROBLEM_ANALYSIS.md",
+            "level": "error"
+          },
+          {
+            "name": "分析报告篇幅 ≥ 1000 字",
+            "ok": true,
+            "detail": "当前 1964 字",
+            "level": "error"
+          },
+          {
+            "name": "包含赛题概述",
+            "ok": true,
+            "detail": "需让读者不看原题也能理解背景",
+            "level": "error"
+          },
+          {
+            "name": "包含子问题拆解",
+            "ok": true,
+            "detail": "每个子问题必须有输入/输出/约束",
+            "level": "error"
+          },
+          {
+            "name": "包含变量或符号说明",
+            "ok": true,
+            "detail": "",
+            "level": "error"
+          },
+          {
+            "name": "包含建模思路",
+            "ok": true,
+            "detail": "",
+            "level": "error"
+          },
+          {
+            "name": "图表预规划存在",
+            "ok": true,
+            "detail": "FIGURE_MANIFEST 供下游图表阶段对账",
+            "level": "error"
+          },
+          {
+            "name": "图表预规划 ≥ 3 张",
+            "ok": true,
+            "detail": "当前识别到 4 张：fig_load_pv, fig_strategy_cost, fig_sensitivity, tikz_pipeline",
+            "level": "error"
+          }
+        ],
+        "errors": 0,
+        "warnings": 0
+      }
+    },
+    "model": {
+      "status": "approved",
+      "attempts": 1,
+      "started_at": "2026-11-28T10:12:55+08:00",
+      "finished_at": "2026-11-28T10:12:55+08:00",
+      "summary": "示例产物已通过契约检查",
+      "gate": {
+        "decision": "approve",
+        "note": "示例演示：人工确认通过",
+        "at": "2026-11-28T10:12:55+08:00"
+      },
+      "validation": {
+        "stage": "model",
+        "ok": true,
+        "checks": [
+          {
+            "name": "建模报告存在",
+            "ok": true,
+            "detail": "modeling\\MODELING_REPORT.md",
+            "level": "error"
+          },
+          {
+            "name": "建模报告篇幅 ≥ 1800 字",
+            "ok": true,
+            "detail": "当前 2756 字",
+            "level": "error"
+          },
+          {
+            "name": "包含模型假设",
+            "ok": true,
+            "detail": "",
+            "level": "error"
+          },
+          {
+            "name": "包含符号说明",
+            "ok": true,
+            "detail": "",
+            "level": "error"
+          },
+          {
+            "name": "包含模型公式",
+            "ok": true,
+            "detail": "至少一个目标函数或递推式",
+            "level": "error"
+          },
+          {
+            "name": "包含约束条件",
+            "ok": true,
+            "detail": "优化类必须写明约束",
+            "level": "error"
+          },
+          {
+            "name": "包含灵敏度/敏感性设计",
+            "ok": true,
+            "detail": "",
+            "level": "error"
+          },
+          {
+            "name": "包含结果预期范围",
+            "ok": true,
+            "detail": "没有预期就无法判断结果是否荒谬",
+            "level": "warn"
+          }
+        ],
+        "errors": 0,
+        "warnings": 0
+      }
+    },
+    "code": {
+      "status": "approved",
+      "attempts": 1,
+      "started_at": "2026-11-28T10:12:55+08:00",
+      "finished_at": "2026-11-28T10:12:55+08:00",
+      "summary": "示例产物已通过契约检查",
+      "gate": {
+        "decision": "approve",
+        "note": "示例演示：人工确认通过",
+        "at": "2026-11-28T10:12:55+08:00"
+      },
+      "validation": {
+        "stage": "code",
+        "ok": true,
+        "checks": [
+          {
+            "name": "存在 Python 实现",
+            "ok": true,
+            "detail": "2 个 .py 文件",
+            "level": "error"
+          },
+          {
+            "name": "没有未实现的占位代码",
+            "ok": true,
+            "detail": "",
+            "level": "error"
+          },
+          {
+            "name": "结果文件存在",
+            "ok": true,
+            "detail": "results\\all_results.json",
+            "level": "error"
+          },
+          {
+            "name": "结果 JSON 可解析且非空",
+            "ok": true,
+            "detail": "顶层类型 dict",
+            "level": "error"
+          },
+          {
+            "name": "结果覆盖至少 1 个子问题",
+            "ok": true,
+            "detail": "4 个顶层键",
+            "level": "error"
+          },
+          {
+            "name": "声明依赖",
+            "ok": true,
+            "detail": "建议写 requirements.txt 以保证可复现",
+            "level": "warn"
+          }
+        ],
+        "errors": 0,
+        "warnings": 0
+      }
+    },
+    "figures": {
+      "status": "approved",
+      "attempts": 1,
+      "started_at": "2026-11-28T10:12:55+08:00",
+      "finished_at": "2026-11-28T10:12:55+08:00",
+      "summary": "示例产物已通过契约检查",
+      "gate": {
+        "decision": "approve",
+        "note": "示例演示：人工确认通过",
+        "at": "2026-11-28T10:12:55+08:00"
+      },
+      "validation": {
+        "stage": "figures",
+        "ok": true,
+        "checks": [
+          {
+            "name": "数据图数量 ≥ 3",
+            "ok": true,
+            "detail": "当前 6 张：fig_load_pv.pdf, fig_load_pv.svg, fig_sensitivity.pdf, fig_sensitivity.svg, fig_strategy_cost.pdf, fig_strategy_cost.svg",
+            "level": "error"
+          },
+          {
+            "name": "图片不是空文件（>1KB）",
+            "ok": true,
+            "detail": "",
+            "level": "error"
+          },
+          {
+            "name": "manifest 中的数据图全部生成",
+            "ok": true,
+            "detail": "计划 3 张",
+            "level": "error"
+          },
+          {
+            "name": "优先输出矢量图",
+            "ok": true,
+            "detail": "印刷级交付建议 PDF",
+            "level": "warn"
+          }
+        ],
+        "errors": 0,
+        "warnings": 0
+      }
+    },
+    "paper": {
+      "status": "approved",
+      "attempts": 1,
+      "started_at": "2026-11-28T10:12:55+08:00",
+      "finished_at": "2026-11-28T10:12:56+08:00",
+      "summary": "示例产物已通过契约检查",
+      "gate": {
+        "decision": "approve",
+        "note": "示例演示：人工确认通过",
+        "at": "2026-11-28T10:12:56+08:00"
+      },
+      "validation": {
+        "stage": "paper",
+        "ok": true,
+        "checks": [
+          {
+            "name": "论文主文件存在",
+            "ok": true,
+            "detail": "paper\\main.tex",
+            "level": "error"
+          },
+          {
+            "name": "论文正文 ≥ 3000 字",
+            "ok": true,
+            "detail": "当前 10049 字（含章节文件）",
+            "level": "error"
+          },
+          {
+            "name": "使用 LaTeX 文档类",
+            "ok": true,
+            "detail": "",
+            "level": "error"
+          },
+          {
+            "name": "包含摘要",
+            "ok": true,
+            "detail": "",
+            "level": "error"
+          },
+          {
+            "name": "章节文件 ≥ 4 个",
+            "ok": true,
+            "detail": "当前 8 个",
+            "level": "error"
+          },
+          {
+            "name": "没有 TODO/占位内容",
+            "ok": true,
+            "detail": "",
+            "level": "error"
+          },
+          {
+            "name": "插图有引用命令",
+            "ok": true,
+            "detail": "已使用 \\includegraphics",
+            "level": "error"
+          },
+          {
+            "name": "论文 PDF 已生成",
+            "ok": true,
+            "detail": "paper\\main.pdf",
+            "level": "error"
+          },
+          {
+            "name": "PDF 可解析",
+            "ok": true,
+            "detail": "12 页",
+            "level": "error"
+          },
+          {
+            "name": "论文页数 ≥ 4",
+            "ok": true,
+            "detail": "当前 12 页",
+            "level": "error"
+          },
+          {
+            "name": "论文页数达到竞赛常见规模（≥8）",
+            "ok": true,
+            "detail": "当前 12 页",
+            "level": "warn"
+          }
+        ],
+        "errors": 0,
+        "warnings": 0
+      }
+    },
+    "poster": {
+      "status": "approved",
+      "attempts": 1,
+      "started_at": "2026-11-28T10:12:56+08:00",
+      "finished_at": "2026-11-28T10:12:56+08:00",
+      "summary": "示例产物已通过契约检查",
+      "gate": {
+        "decision": "approve",
+        "note": "示例演示：人工确认通过",
+        "at": "2026-11-28T10:12:56+08:00"
+      },
+      "validation": {
+        "stage": "poster",
+        "ok": true,
+        "checks": [
+          {
+            "name": "海报 PDF 存在",
+            "ok": true,
+            "detail": "poster\\poster.pdf",
+            "level": "error"
+          },
+          {
+            "name": "海报 PDF 可解析",
+            "ok": true,
+            "detail": "",
+            "level": "error"
+          },
+          {
+            "name": "海报为单页",
+            "ok": true,
+            "detail": "当前 1 页",
+            "level": "error"
+          },
+          {
+            "name": "高宽比为 1:√2",
+            "ok": true,
+            "detail": "当前 1:1.4137",
+            "level": "error"
+          },
+          {
+            "name": "达到 A 系列印刷尺寸（短边 ≥ 420mm）",
+            "ok": true,
+            "detail": "短边约 841 mm（A3=297, A2=420, A1=594, A0=841）",
+            "level": "warn"
+          },
+          {
+            "name": "海报包含团队成员姓名",
+            "ok": true,
+            "detail": "找到：孙毅恒、高海航、王璇羿",
+            "level": "error"
+          },
+          {
+            "name": "海报包含关键结果数字",
+            "ok": true,
+            "detail": "",
+            "level": "warn"
+          },
+          {
+            "name": "提供讲解稿",
+            "ok": true,
+            "detail": "建议附 60–120 秒讲稿",
+            "level": "warn"
+          }
+        ],
+        "errors": 0,
+        "warnings": 0
+      }
+    }
+  }
+}

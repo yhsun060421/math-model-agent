@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "如果本仓库对你的工作有帮助，请按以下格式引用。"
+title: "MathModel Copilot: An Auditable Human-in-the-Loop Agent for Mathematical Modeling"
+authors:
+  - family-names: "孙"
+    given-names: "毅恒"
+  - family-names: "高"
+    given-names: "海航"
+  - family-names: "王"
+    given-names: "璇羿"
+version: 1.0.0
+date-released: 2026-11-28
+url: "https://github.com/yhsun060421/math-model-agent"
+license: MIT
+keywords:
+  - agent
+  - mathematical-modeling
+  - human-in-the-loop
+  - claude
+  - latex

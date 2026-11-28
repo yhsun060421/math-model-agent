@@ -1,0 +1,27 @@
+name: 功能建议
+description: 建议一个新阶段、契约或工具
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 你遇到的具体问题
+      description: 不要只写「希望支持 X」，请说明现在的流程卡在哪里
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 你的方案
+      description: 涉及哪个阶段？需要什么契约或工具？
+    validations:
+      required: true
+  - type: textarea
+    id: contract
+    attributes:
+      label: 如何机器验收
+      description: |
+        新功能完成后，用什么可执行的检查证明它真的完成了？
+        这比功能描述更重要。
+    validations:
+      required: false

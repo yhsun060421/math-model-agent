@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="460" viewBox="0 0 720 460">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>text{font-family:"Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#243447} .axis{stroke:#9aa7b4;stroke-width:1} .grid{stroke:#e6ebf0;stroke-width:1}</style>
+<text x="90" y="34" font-size="22" font-weight="700">两种购电策略的总成本</text>
+<line class="grid" x1="90" y1="390.0" x2="680" y2="390.0"/>
+<text x="80" y="394.0" font-size="12" text-anchor="end">0万</text>
+<line class="grid" x1="90" y1="310.0" x2="680" y2="310.0"/>
+<text x="80" y="314.0" font-size="12" text-anchor="end">1490万</text>
+<line class="grid" x1="90" y1="230.0" x2="680" y2="230.0"/>
+<text x="80" y="234.0" font-size="12" text-anchor="end">2980万</text>
+<line class="grid" x1="90" y1="150.0" x2="680" y2="150.0"/>
+<text x="80" y="154.0" font-size="12" text-anchor="end">4470万</text>
+<line class="grid" x1="90" y1="70.0" x2="680" y2="70.0"/>
+<text x="80" y="74.0" font-size="12" text-anchor="end">5960万</text>
+<rect x="155.6" y="111.7" width="163.9" height="278.3" fill="#5b7c99"/>
+<text x="237.5" y="103.7" font-size="14" text-anchor="middle">5182.5万</text>
+<text x="237.5" y="414" font-size="14" text-anchor="middle">日前固定</text>
+<rect x="450.6" y="136.7" width="163.9" height="253.3" fill="#d97745"/>
+<text x="532.5" y="128.7" font-size="14" text-anchor="middle">4716.9万</text>
+<text x="532.5" y="414" font-size="14" text-anchor="middle">日内滚动</text>
+<text x="20" y="230.0" font-size="14" transform="rotate(-90 20 230.0)">成本 / 元</text>
+</svg>

@@ -1,0 +1,20 @@
+{"at": "2026-11-28T10:12:55+08:00", "event": "init", "stage": null, "detail": "项目初始化：波动电价下的微网源荷储滚动调度"}
+{"at": "2026-11-28T10:12:55+08:00", "event": "stage_start", "stage": "analyze", "detail": "第 1 次尝试"}
+{"at": "2026-11-28T10:12:55+08:00", "event": "stage_awaiting_gate", "stage": "analyze", "detail": "示例产物已通过契约检查"}
+{"at": "2026-11-28T10:12:55+08:00", "event": "gate_approve", "stage": "analyze", "detail": "示例演示：人工确认通过"}
+{"at": "2026-11-28T10:12:55+08:00", "event": "stage_start", "stage": "model", "detail": "第 1 次尝试"}
+{"at": "2026-11-28T10:12:55+08:00", "event": "stage_awaiting_gate", "stage": "model", "detail": "示例产物已通过契约检查"}
+{"at": "2026-11-28T10:12:55+08:00", "event": "gate_approve", "stage": "model", "detail": "示例演示：人工确认通过"}
+{"at": "2026-11-28T10:12:55+08:00", "event": "stage_start", "stage": "code", "detail": "第 1 次尝试"}
+{"at": "2026-11-28T10:12:55+08:00", "event": "stage_awaiting_gate", "stage": "code", "detail": "示例产物已通过契约检查"}
+{"at": "2026-11-28T10:12:55+08:00", "event": "gate_approve", "stage": "code", "detail": "示例演示：人工确认通过"}
+{"at": "2026-11-28T10:12:55+08:00", "event": "stage_start", "stage": "figures", "detail": "第 1 次尝试"}
+{"at": "2026-11-28T10:12:55+08:00", "event": "stage_awaiting_gate", "stage": "figures", "detail": "示例产物已通过契约检查"}
+{"at": "2026-11-28T10:12:55+08:00", "event": "gate_approve", "stage": "figures", "detail": "示例演示：人工确认通过"}
+{"at": "2026-11-28T10:12:55+08:00", "event": "stage_start", "stage": "paper", "detail": "第 1 次尝试"}
+{"at": "2026-11-28T10:12:56+08:00", "event": "stage_awaiting_gate", "stage": "paper", "detail": "示例产物已通过契约检查"}
+{"at": "2026-11-28T10:12:56+08:00", "event": "gate_approve", "stage": "paper", "detail": "示例演示：人工确认通过"}
+{"at": "2026-11-28T10:12:56+08:00", "event": "stage_start", "stage": "poster", "detail": "第 1 次尝试"}
+{"at": "2026-11-28T10:12:56+08:00", "event": "stage_awaiting_gate", "stage": "poster", "detail": "示例产物已通过契约检查"}
+{"at": "2026-11-28T10:12:56+08:00", "event": "gate_approve", "stage": "poster", "detail": "示例演示：人工确认通过"}
+{"at": "2026-11-28T10:12:56+08:00", "event": "project_completed", "stage": "poster", "detail": "全部六段完成"}
