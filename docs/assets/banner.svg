@@ -22,7 +22,7 @@
   <g font-family="'Segoe UI','Microsoft YaHei','Noto Sans SC',sans-serif">
     <text x="64" y="86" fill="#8fb3c9" font-size="16" letter-spacing="4">HUMAN-IN-THE-LOOP · MATH MODELING AGENT</text>
     <text x="62" y="152" fill="#f4f8fb" font-size="54" font-weight="700">MathModel Copilot</text>
-    <text x="64" y="196" fill="#b8cfe0" font-size="22">把数学建模 Skill 变成有状态、有工具、有契约、有人工门禁的 Agent</text>
+    <text x="64" y="196" fill="#b8cfe0" font-size="22">面向数学建模竞赛的六段式智能体：从赛题分析到论文与海报</text>
     <rect x="64" y="220" width="88" height="4" rx="2" fill="url(#accent)"/>
 
     <g transform="translate(64,262)">
