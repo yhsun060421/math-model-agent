@@ -163,10 +163,12 @@ def _manifest_data_entries(path: Path) -> tuple[list[str], list[str]]:
     in_data = False
     for line in text.splitlines():
         stripped = line.strip()
-        if re.match(r"^\*\*.*数据图.*\*\*", stripped):
+        if re.match(r"^#{1,6}\s*数据图", stripped) or re.match(
+            r"^\*\*.*数据图.*\*\*", stripped
+        ):
             in_data = True
             continue
-        if re.match(r"^\*\*.+\*\*$", stripped) and "数据图" not in stripped:
+        if re.match(r"^#{1,6}\s", stripped) or re.match(r"^\*\*.+\*\*$", stripped):
             in_data = False
             continue
         for name in MANIFEST_NAME_RE.findall(line):
@@ -344,6 +346,12 @@ def _check_poster(root: Path, res: ValidationResult, cfg: AgentConfig) -> None:
         res.add("海报为单页", info.pages == 1, f"当前 {info.pages} 页")
     ratio = info.ratio
     if ratio is not None:
+        if info.width_pt and info.height_pt:
+            res.add(
+                "海报为竖版",
+                info.height_pt > info.width_pt,
+                f"{info.width_pt:.0f} × {info.height_pt:.0f} pt",
+            )
         res.add("高宽比为 1:√2", abs(ratio - 1.4142) <= 0.03, f"当前 1:{ratio:.4f}")
         if info.width_pt and info.height_pt:
             short_mm = min(info.width_pt, info.height_pt) * 25.4 / 72
