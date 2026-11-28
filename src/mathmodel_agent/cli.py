@@ -10,7 +10,7 @@ from typing import Sequence
 
 from . import __version__
 from .config import TeamMember
-from .orchestrator import demo, gate, init_project, load, report, run, status, validate
+from .orchestrator import demo, gate, init_project, report, run, status, validate
 from .skills import inventory
 from .stages import STAGES
 

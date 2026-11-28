@@ -7,11 +7,11 @@ import shutil
 from pathlib import Path
 from typing import Any, Callable
 
-from .config import CONFIG_FILENAME, AgentConfig, TeamMember
+from .config import AgentConfig, TeamMember
 from .contracts import validate as run_validation
 from .llm import StageRun, run_stage as llm_run_stage
 from .prompts import stage_brief
-from .stages import STAGES, STAGE_BY_KEY, get_stage
+from .stages import STAGES, get_stage
 from .state import RunState, StateError, now_iso
 
 EventFn = Callable[[str, str], None]
